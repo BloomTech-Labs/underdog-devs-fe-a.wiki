@@ -1,5 +1,3 @@
-# Underdog Devs Product Roadmap
-
 ## Type
 
 **Web (Node)** (Build-On)
